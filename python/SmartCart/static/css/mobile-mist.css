@@ -1,0 +1,47 @@
+/* Task-first homepage; welcome artwork and its controls are untouched. */
+body.mvp-app:has(.practical-home:not([hidden])){background:#fff;color:#252a30;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}
+body.mvp-app:has(.practical-home:not([hidden])) .app-shell{padding:22px 22px 116px;background:none}
+body.mvp-app:has(.practical-home:not([hidden])) .app-header{margin-bottom:14px}
+body.mvp-app:has(.practical-home:not([hidden])) .logo{background:none;color:#52718a;border:0;box-shadow:none;width:26px;height:30px;border-radius:0}
+body.mvp-app:has(.practical-home:not([hidden])) .brand h1{font-size:16px;letter-spacing:.8px;color:#303a43;font-weight:600}
+body.mvp-app:has(.practical-home:not([hidden])) .brand-caption{display:none}
+body.mvp-app:has(.practical-home:not([hidden])) .account-chip{background:none;border:0;color:#52687c;font-size:12px;min-height:44px;padding:8px 0 8px 12px}
+body.mvp-app:has(.practical-home:not([hidden])) .app-session-line{padding:0 0 16px;margin:0 0 23px;border-bottom:1px solid #ebedf0}
+body.mvp-app:has(.practical-home:not([hidden])) .simulation-badge,body.mvp-app:has(.practical-home:not([hidden])) #networkStatus{font-size:11px;color:#6c7783}
+.mvp-app .practical-home .shopping-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mvp-app .practical-home h2{font-size:27px;letter-spacing:-.7px;line-height:1.3;color:#252a30;font-weight:600;margin:0}
+.mvp-app .practical-home .home-text-action{background:none;border:0;border-radius:4px;box-shadow:none;color:#4e6a83;font-size:13px;min-height:44px;padding:8px 0;white-space:nowrap}
+.mvp-app .practical-home .home-summary{font-size:13px;line-height:1.6;color:#6a747e;margin:5px 0 20px}.summary-dot{margin:0 9px;color:#a3aab1}
+.mvp-app .practical-home .home-add{display:flex;align-items:center;gap:10px;padding:4px 4px 4px 15px;background:#f2f4f6;border-radius:12px;margin:0 0 8px}
+body.mvp-app .practical-home .home-add input:not([type=checkbox]){background:transparent!important;border:0!important;border-radius:0!important;color:#303b46!important;padding:9px 0;font-size:16px;min-width:0;min-height:44px;flex:1;width:100%;outline-offset:2px}
+.mvp-app .practical-home .home-add input::placeholder{color:#6f7d8a;font-size:14px}
+.mvp-app .practical-home .home-add button{display:grid;place-items:center;flex:none;background:#52718a;color:white;border:0;border-radius:9px;width:44px;height:44px;font-size:25px;font-weight:400;box-shadow:none;padding:0}
+.mvp-app .practical-home .home-add button:disabled{opacity:.5}
+.mvp-app .practical-home .home-items{padding:0;margin:0;list-style:none}
+.mvp-app .practical-home .home-items li{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;border-bottom:1px solid #edf0f2;padding:9px 0;background:none;border-radius:0}
+.mvp-app .practical-home .home-items label{display:flex;align-items:center;gap:12px;min-height:40px;flex:1;min-width:0;font-size:16px;color:#303b46;line-height:1.5;overflow-wrap:anywhere}
+body.mvp-app .practical-home .home-items input[type=checkbox]{appearance:auto;position:static;opacity:1;width:19px;height:19px;flex:none;margin:0;accent-color:#52718a}
+.mvp-app .practical-home .home-items .done{text-decoration:line-through;color:#7d8790}.home-item-quantity{font-size:14px;color:#6a747e;font-variant-numeric:tabular-nums}
+.mvp-app .practical-home .home-list-empty{padding:28px 0 35px;text-align:left}.mvp-app .practical-home .home-list-empty p{font-size:16px;color:#56616c;margin:0 0 7px}.mvp-app .practical-home .home-list-empty span{font-size:13px;color:#6f7a85}
+.mvp-app .practical-home .home-list-more{background:none;border:0;color:#4e6a83;font-size:13px;min-height:44px;margin-top:8px;padding:8px 0}
+.mvp-app .practical-home .home-store{margin-top:24px;padding-top:21px;border-top:1px solid #e7eaee}
+.mvp-app .practical-home .home-store h3{color:#697480;font-size:12px;font-weight:400;margin:0 0 14px}
+.mvp-app .practical-home .home-store-row,.mvp-app .practical-home .home-device-row{display:flex;gap:12px;align-items:center}
+.mvp-app .practical-home .home-store-row>.icon,.mvp-app .practical-home .home-device-row>.icon{color:#657b8e;width:21px;height:21px;flex:none}
+.mvp-app .practical-home .home-store-row>div,.mvp-app .practical-home .home-device-row>div{flex:1;min-width:0}
+.mvp-app .practical-home .home-store-row strong{font-size:16px;color:#303b46;font-weight:500}.mvp-app .practical-home .home-store-row p{font-size:12px;color:#6c7782;line-height:1.6;margin:5px 0 0}
+.mvp-app .practical-home .home-device{margin:24px 0 0;padding:21px 0;border-top:1px solid #e7eaee;border-bottom:1px solid #e7eaee}
+.mvp-app .practical-home .home-device h3{font-size:15px;font-weight:500;line-height:1.5;color:#303b46;margin:0 0 5px}
+.mvp-app .practical-home .home-device p{font-size:12px;color:#6c7782;margin:0;line-height:1.6}
+.mvp-app .practical-home .scan-link{border:1px solid #dde4eb;border-radius:10px;min-height:52px;padding:8px 11px;gap:3px;color:#4e6a83;background:#f8fafb;font-size:11px;box-shadow:none}
+.mvp-app .practical-home .scan-link .icon{width:23px;height:23px;color:#52718a}
+.mvp-app .practical-home .home-device-foot{display:flex;justify-content:space-between;align-items:center;margin:9px 0 -8px 33px;font-size:12px;color:#6c7782}
+body.mvp-app:has(.practical-home:not([hidden])) .app-footer{font-size:10px;line-height:1.8;color:#737f8b;margin-top:18px}
+body.mvp-app:has(.practical-home:not([hidden])) .mvp-bottom{bottom:0;width:100%;max-width:480px;min-height:76px;padding:8px 6px max(8px,env(safe-area-inset-bottom));border:0;border-top:1px solid #e7eaee;border-radius:0;background:#fffffff5;box-shadow:none;backdrop-filter:blur(12px)}
+body.mvp-app:has(.practical-home:not([hidden])) .mvp-bottom button{color:#77838e;font-size:11px;gap:5px;min-height:56px}
+body.mvp-app:has(.practical-home:not([hidden])) .mvp-bottom .central-scan{margin-top:0}
+body.mvp-app:has(.practical-home:not([hidden])) .mvp-bottom .central-scan .icon{padding:0;border:0;background:none;color:#77838e;box-shadow:none;width:22px;height:22px;border-radius:0}
+body.mvp-app:has(.practical-home:not([hidden])) .mvp-bottom button:not(.central-scan)[aria-current=page]{color:#496981}
+body.mvp-app:has(.practical-home:not([hidden])) .mvp-bottom button:not(.central-scan)[aria-current=page] .icon{background:none;box-shadow:none;border-radius:0}
+body.mvp-app:has(.practical-home:not([hidden])) .mvp-bottom button:not(.central-scan):hover{color:#496981;background:#f2f5f7}
+@media(max-width:360px){body.mvp-app:has(.practical-home:not([hidden])) .app-shell{padding-inline:17px}.mvp-app .practical-home .home-store-row{gap:9px}.mvp-app .practical-home .home-store-row strong{font-size:15px}.mvp-app .practical-home .home-text-action{font-size:12px}}

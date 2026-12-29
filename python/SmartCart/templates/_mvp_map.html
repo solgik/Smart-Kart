@@ -1,0 +1,31 @@
+<div class="mvp-map-card"><div class="mvp-map-head"><span>시뮬레이션 마트 · 약 4.95 × 3.05 m</span><div><button data-zoom="-1" type="button" aria-label="지도 축소">−</button><span id="mapZoom">100%</span><button data-zoom="1" type="button" aria-label="지도 확대">＋</button></div></div><div class="mvp-map-scroll"><div id="mapCanvas">  <svg class="supermarket-svg" id="supermarketMap" viewBox="0 0 990 610" role="img" aria-label="가상 마트 지도, 입구 포함、출구、통로와 진열대 20개" xmlns="http://www.w3.org/2000/svg">
+    <rect class="map-floor" x="10" y="10" width="970" height="590" rx="18"/>
+    <rect class="map-aisle" x="175" y="40" width="55" height="490"/>
+    <rect class="map-aisle" x="370" y="40" width="55" height="490"/>
+    <rect class="map-aisle" x="89" y="517.5" width="32" height="30.5"/>
+    <rect class="map-aisle" x="479" y="517.5" width="32" height="30.5"/>
+    <rect class="map-aisle" x="565" y="40" width="55" height="490"/><rect class="map-aisle" x="760" y="40" width="55" height="490"/>
+    {% for y in [140, 260, 380, 500] %}
+    <rect class="map-aisle" x="25" y="{{ y }}" width="940" height="35" rx="4"/>
+    <text class="aisle-label" x="300" y="{{ y + 23 }}">통로</text>
+    {% endfor %}
+    {% for shelf in shelves %}
+    <g class="map-shelf" data-shelf="{{ shelf.shelf_code }}">
+      <title>{{ shelf.area }} · {{ shelf.shelf_code }}</title>
+      <rect x="{{ shelf.map_x }}" y="{{ shelf.map_y }}" width="140" height="65" rx="10"/>
+      <text class="shelf-code" x="{{ shelf.map_x + 70 }}" y="{{ shelf.map_y + 27 }}">{{ shelf.shelf_code }}</text>
+      <text x="{{ shelf.map_x + 70 }}" y="{{ shelf.map_y + 50 }}">{{ shelf.area }}</text>
+    </g>
+    {% endfor %}
+    <text class="aisle-label" x="300" y="37">SMARTCART · 가상 마트</text>
+    <rect class="map-door" x="35" y="548" width="140" height="36" rx="8"/>
+    <text class="door-label" x="105" y="573">입구</text>
+    <rect class="map-door" x="425" y="548" width="140" height="36" rx="8"/>
+    <text class="door-label" x="495" y="573">출구 / 계산대 구역</text>
+    <polyline id="motionTrail" class="motion-trail" points=""/><g id="navigationOverlay" aria-hidden="true">
+      <polyline id="routePath" class="route-path" points=""/>
+      <g id="routeWaypoints"></g>
+      <circle id="virtualPosition" class="virtual-position" cx="105" cy="540" r="8" hidden/>
+    </g>
+    <circle id="simUser" class="sim-user" cx="105" cy="540" r="8" hidden/><circle id="simObstacle" class="sim-obstacle" cx="105" cy="540" r="13" hidden/>
+  </svg></div></div><div class="mvp-legend"><span>● 시뮬레이션 카트</span><span>● 시뮬레이션 사용자</span><span>━ 경로 만들기</span><span>┄ 이동 경로</span></div></div>
